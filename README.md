@@ -23,3 +23,5 @@ Extensión de navegador de asistente inteligente de accesibilidad web desarrolla
   - Activa "Modo desarrollador".
   - Pulse "Cargar descomprimida".
   - Seleccione la dirección donde se ubique la carpeta del proyecto.
+
+Demo: https://drive.google.com/drive/folders/1iUbucV1_nTVmcfddS8dutbfG25V7zJA8?usp=sharing
